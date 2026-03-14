@@ -1,0 +1,22 @@
+{
+  "name": "bym-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.183.1",
+    "nuxt": "^3.14.0",
+    "sass": "^1.77.0",
+    "three": "^0.170.0",
+    "typescript": "^5.6.0",
+    "vue": "^3.5.0",
+    "vue-tsc": "^2.2.12"
+  }
+}

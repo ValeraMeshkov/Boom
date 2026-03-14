@@ -1,0 +1,47 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.about {
+  @include section-padding;
+  background: $color-bg-alt;
+}
+
+.about__title,
+.section-title.about__title {
+  @include section-title;
+}
+
+.about__text {
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+  color: $color-text-muted;
+  font-size: $font-size-lg;
+}
+
+.contacts {
+  @include section-padding;
+}
+
+.contacts__title,
+.section-title.contacts__title {
+  @include section-title;
+}
+
+.contacts__text {
+  text-align: center;
+  color: $color-text-muted;
+  margin-bottom: $space-4;
+}
+
+.contacts__links {
+  display: flex;
+  justify-content: center;
+  gap: $space-4;
+  flex-wrap: wrap;
+}
+
+.contacts__link,
+.contacts__link.external-link {
+  @include cta-button;
+}

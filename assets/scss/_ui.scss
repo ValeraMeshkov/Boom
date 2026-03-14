@@ -1,0 +1,16 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.section-title {
+  @include section-title;
+}
+
+.cta-button {
+  @include cta-button;
+}
+
+.external-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}

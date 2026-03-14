@@ -1,0 +1,64 @@
+@use 'variables' as *;
+
+@mixin container {
+  width: 100%;
+  max-width: $container-max;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: $container-padding;
+  padding-right: $container-padding;
+}
+
+@mixin section-padding {
+  padding-top: $space-12;
+  padding-bottom: $space-12;
+}
+
+@mixin section-title {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $space-6;
+  text-align: center;
+  color: $color-text;
+}
+
+@mixin cta-button {
+  display: inline-block;
+  padding: $space-3 $space-6;
+  background: $color-accent;
+  color: #fff;
+  font-weight: $font-weight-semibold;
+  font-size: $font-size-lg;
+  border-radius: $radius-xl;
+  transition: background $transition-fast;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  &:hover {
+    background: $color-accent-hover;
+  }
+}
+
+@mixin card-base {
+  background: $color-card;
+  border-radius: $radius-2xl;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+  transition: box-shadow $transition-fast, transform $transition-fast;
+  &:hover {
+    box-shadow: $shadow-card-hover;
+    transform: translateY(-2px);
+  }
+}
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == tablet {
+    @media (min-width: $bp-tablet) {
+      @content;
+    }
+  } @else if $breakpoint == desktop {
+    @media (min-width: $bp-desktop) {
+      @content;
+    }
+  }
+}

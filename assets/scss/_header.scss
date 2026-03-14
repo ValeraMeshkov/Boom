@@ -1,0 +1,114 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.header {
+  background: $color-card;
+  box-shadow: $shadow-sm;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__inner {
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: $space-4 $container-padding;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+}
+
+.header-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  font-weight: $font-weight-bold;
+  font-size: 1.125rem;
+  color: $color-text;
+}
+
+.header-logo__icon {
+  font-size: 1.5rem;
+}
+
+.header-logo__text {
+  white-space: nowrap;
+}
+
+.header__nav {
+  display: none;
+  align-items: center;
+  gap: $space-6;
+}
+
+.header-nav__link {
+  font-size: $font-size-md;
+  color: $color-text-muted;
+  transition: color $transition-fast;
+  &.router-link-active,
+  &:hover {
+    color: $color-text;
+  }
+}
+
+.header-social__link {
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+  padding: $space-1 $space-2;
+  border-radius: $radius-sm;
+  transition: color $transition-fast, background $transition-fast;
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.header-burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: $radius-md;
+  transition: background $transition-fast;
+  &:hover {
+    background: $color-bg-alt;
+  }
+}
+
+.header-burger__line {
+  width: 22px;
+  height: 2px;
+  background: $color-text;
+  border-radius: 1px;
+  margin: 0 auto;
+}
+
+.header__nav-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  padding: $space-4 $container-padding;
+  background: $color-card;
+  border-top: 1px solid $color-border;
+  .header-nav {
+    flex-direction: column;
+  }
+}
+
+@include respond-to(desktop) {
+  .header__nav {
+    display: flex;
+  }
+  .header__burger {
+    display: none;
+  }
+  .header__nav-mobile {
+    display: none;
+  }
+}

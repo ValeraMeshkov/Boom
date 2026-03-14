@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafafa"/>
+      <stop offset="100%" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4ecf5"/>
+      <stop offset="50%" stop-color="#b8d8e8"/>
+      <stop offset="100%" stop-color="#9ac0d8"/>
+    </linearGradient>
+    <linearGradient id="boxInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cce8f2"/>
+      <stop offset="100%" stop-color="#b0d4e4"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b89ac9"/>
+      <stop offset="50%" stop-color="#d4b8e0"/>
+      <stop offset="100%" stop-color="#b89ac9"/>
+    </linearGradient>
+    <radialGradient id="bow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8d8f0"/>
+      <stop offset="60%" stop-color="#d4b8e0"/>
+      <stop offset="100%" stop-color="#c5a8d4"/>
+    </radialGradient>
+    <radialGradient id="cloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#f0f0f0"/>
+    </radialGradient>
+    <linearGradient id="hat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4b8e0"/>
+      <stop offset="100%" stop-color="#b89ac9"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#333" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="360" height="380" fill="url(#bg)"/>
+
+  <!-- ========== ВИД СВЕРХУ: всё в одной плоскости ========== -->
+
+  <!-- Крышка (вид сверху) — прямоугольник, сверху по центру -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="32" width="216" height="112" rx="8" fill="url(#box)" stroke="#9ab8c9" stroke-width="1"/>
+    <rect x="80" y="40" width="200" height="88" rx="6" fill="url(#boxInner)"/>
+    <!-- Лента на крышке (крест) -->
+    <rect x="72" y="80" width="216" height="16" fill="url(#ribbon)"/>
+    <rect x="168" y="32" width="24" height="112" fill="url(#ribbon)"/>
+    <path d="M80 88 L288 88 M80 96 L288 96" stroke="#fff" stroke-width="1" stroke-dasharray="5 4" fill="none" opacity="0.9"/>
+    <path d="M176 40 L176 144" stroke="#fff" stroke-width="1" stroke-dasharray="5 4" fill="none" opacity="0.9"/>
+    <!-- Узор сердечки на ленте крышки -->
+    <path d="M100 86 Q102 82 105 85 Q108 88 105 91 Q102 94 100 91 Z" fill="#fff" opacity="0.9"/>
+    <path d="M180 86 Q182 82 185 85 Q188 88 185 91 Q182 94 180 91 Z" fill="#fff" opacity="0.9"/>
+    <path d="M260 86 Q262 82 265 85 Q268 88 265 91 Q262 94 260 91 Z" fill="#fff" opacity="0.9"/>
+    <!-- Бант на крышке (вид сверху) — пышный, по центру сверху -->
+    <ellipse cx="180" cy="52" rx="36" ry="22" fill="url(#bow)"/>
+    <ellipse cx="180" cy="48" rx="30" ry="18" fill="url(#bow)"/>
+    <ellipse cx="180" cy="44" rx="24" ry="14" fill="url(#bow)"/>
+    <circle cx="180" cy="50" r="10" fill="url(#ribbon)"/>
+  </g>
+
+  <!-- Коробка (вид сверху): верхняя грань + передняя грань с "FOR YOU!" -->
+  <g filter="url(#shadow)">
+    <!-- Верх коробки -->
+    <rect x="88" y="168" width="184" height="120" rx="6" fill="url(#box)" stroke="#9ab8c9" stroke-width="1"/>
+    <rect x="96" y="176" width="168" height="96" rx="4" fill="url(#boxInner)"/>
+    <!-- Лента на коробке (крест) -->
+    <rect x="88" y="218" width="184" height="20" fill="url(#ribbon)"/>
+    <rect x="178" y="168" width="20" height="120" fill="url(#ribbon)"/>
+    <path d="M96 226 L272 226 M96 234 L272 234" stroke="#fff" stroke-width="1" stroke-dasharray="5 4" fill="none" opacity="0.9"/>
+    <path d="M186 176 L186 288" stroke="#fff" stroke-width="1" stroke-dasharray="5 4" fill="none" opacity="0.9"/>
+    <!-- Полоска с зигзагом и точками над "FOR YOU!" -->
+    <path d="M100 202 L108 198 L116 202 L124 198 L132 202 L140 198 L148 202 L156 198 L164 202 L172 198 L180 202 L188 198 L196 202 L204 198 L212 202 L220 198 L228 202 L236 198 L244 202 L252 198 L260 202" stroke="#e8dcb0" stroke-width="1.5" fill="none" opacity="0.9"/>
+    <circle cx="108" cy="201" r="2" fill="#c5a8d4"/>
+    <circle cx="132" cy="199" r="2" fill="#c5a8d4"/>
+    <circle cx="156" cy="201" r="2" fill="#c5a8d4"/>
+    <circle cx="180" cy="199" r="2" fill="#c5a8d4"/>
+    <circle cx="204" cy="201" r="2" fill="#c5a8d4"/>
+    <circle cx="228" cy="199" r="2" fill="#c5a8d4"/>
+    <circle cx="252" cy="201" r="2" fill="#c5a8d4"/>
+    <!-- Надпись "FOR YOU!" — строго на передней части коробки (между лентами) -->
+    <text x="180" y="212" text-anchor="middle" fill="#a88bb8" font-size="16" font-weight="bold" font-family="system-ui, sans-serif">FOR YOU!</text>
+    <!-- Сердечки внутри коробки (вид сверху) -->
+    <path d="M140 258 Q143 252 147 256 Q151 260 147 264 Q143 268 140 264 Q137 260 140 258" fill="#ffb6c1"/>
+    <path d="M180 262 Q183 256 187 260 Q191 264 187 268 Q183 272 180 268 Q177 264 180 262" fill="#ffd6e8"/>
+    <path d="M220 258 Q223 252 227 256 Q231 260 227 264 Q223 268 220 264 Q217 260 220 258" fill="#ffb6c1"/>
+    <!-- Блёстки -->
+    <path d="M120 184 L122 188 L126 188 L123 191 L124 195 L120 192 L116 195 L117 191 L114 188 Z" fill="#fff" opacity="0.85"/>
+    <path d="M240 184 L242 188 L246 188 L243 191 L244 195 L240 192 L236 195 L237 191 L234 188 Z" fill="#fff" opacity="0.85"/>
+  </g>
+
+  <!-- Облако (вид сверху — круг с лицом) -->
+  <g filter="url(#shadow)">
+    <circle cx="268" cy="172" r="42" fill="url(#cloud)" stroke="#e0e0e0" stroke-width="1"/>
+    <ellipse cx="248" cy="168" rx="18" ry="24" fill="url(#cloud)" stroke="#ddd" stroke-width="0.8"/>
+    <ellipse cx="288" cy="168" rx="18" ry="24" fill="url(#cloud)" stroke="#ddd" stroke-width="0.8"/>
+    <path d="M252 168 Q260 172 268 168" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M268 168 Q276 172 284 168" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="258" cy="178" rx="10" ry="6" fill="#ffb6c1" opacity="0.75"/>
+    <ellipse cx="278" cy="178" rx="10" ry="6" fill="#ffb6c1" opacity="0.75"/>
+    <path d="M258 188 Q268 196 278 188" stroke="#333" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <rect x="256" y="128" width="24" height="12" rx="2" fill="url(#hat)"/>
+    <ellipse cx="268" cy="128" rx="16" ry="8" fill="url(#hat)"/>
+  </g>
+
+  <!-- Сердечки вокруг (пастель: розовый, лавандовый, мята, жёлтый) -->
+  <path d="M60 200 Q63 194 67 198 Q71 202 67 206 Q63 210 60 206 Q57 202 60 200" fill="#ffb6c1"/>
+  <path d="M300 140 Q303 134 307 138 Q311 142 307 146 Q303 150 300 146 Q297 142 300 140" fill="#ffd6e8"/>
+  <path d="M310 240 Q313 234 317 238 Q321 242 317 246 Q313 250 310 246 Q307 242 310 240" fill="#d4b8e0"/>
+  <path d="M50 260 Q53 254 57 258 Q61 262 57 266 Q53 270 50 266 Q47 262 50 260" fill="#fff4c5"/>
+  <path d="M200 120 Q203 114 207 118 Q211 122 207 126 Q203 130 200 126 Q197 122 200 120" fill="#d4f0d4"/>
+  <path d="M260 100 Q263 94 267 98 Q271 102 267 106 Q263 110 260 106 Q257 102 260 100" fill="#c5e3ff"/>
+  <path d="M100 240 Q103 234 107 238 Q111 242 107 246 Q103 250 100 246 Q97 242 100 240" fill="#e8d5e0"/>
+
+  <!-- Звёзды -->
+  <path d="M72 228 L74 234 L80 234 L75 238 L77 244 L72 240 L67 244 L69 238 L64 234 Z" fill="#fff4c5"/>
+  <path d="M288 200 L290 205 L295 205 L291 208 L292 213 L288 210 L284 213 L285 208 L281 205 Z" fill="#ffd6e8"/>
+  <path d="M320 180 L321.5 184 L326 184 L322.5 186.5 L323.5 191 L320 188 L316.5 191 L317.5 186.5 L314 184 Z" fill="#c5e3ff"/>
+  <path d="M40 300 L41.5 304 L46 304 L42.5 306.5 L43.5 311 L40 308 L36.5 311 L37.5 306.5 L34 304 Z" fill="#d4f0d4"/>
+
+  <!-- Волнистые ленточки конфетти -->
+  <path d="M90 280 Q95 275 100 280 Q105 285 100 290" stroke="#d4b8e0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M270 220 Q275 215 280 220 Q285 225 280 230" stroke="#a8d4c5" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M320 260 Q325 255 330 260 Q335 265 330 270" stroke="#ffd6e8" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Конфетти на «полу» (внизу) -->
+  <ellipse cx="80" cy="348" rx="10" ry="5" fill="#ffd6e8" opacity="0.9"/>
+  <ellipse cx="180" cy="352" rx="8" ry="4" fill="#c5e3ff" opacity="0.9"/>
+  <ellipse cx="280" cy="348" rx="9" ry="4.5" fill="#d4f0d4" opacity="0.9"/>
+  <ellipse cx="130" cy="355" rx="6" ry="3" fill="#d4b8e0" opacity="0.9"/>
+  <ellipse cx="230" cy="350" rx="7" ry="3.5" fill="#fff4c5" opacity="0.9"/>
+</svg>
