@@ -1,0 +1,1 @@
+import{d as n,c as o,r as t,o as a}from"./LyYXZX9h.js";const r={class:"container"},_=n({name:"AppContainer",__name:"AppContainer",setup(s){return(e,c)=>(a(),o("div",r,[t(e.$slots,"default")]))}});export{_};

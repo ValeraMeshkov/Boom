@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fffde7"/><stop offset="100%" stop-color="#fff9c4"/></linearGradient>
+    <linearGradient id="box5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffecb3"/><stop offset="100%" stop-color="#ffe082"/></linearGradient>
+    <linearGradient id="ribbon5" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ef9a9a"/><stop offset="100%" stop-color="#e57373"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg5)" rx="24"/>
+  <!-- 87:0O H8@>:0O :>@>1:0 -->
+  <rect x="70" y="200" width="180" height="70" rx="10" fill="url(#box5)" stroke="#ffca28" stroke-width="1"/>
+  <rect x="82" y="210" width="156" height="50" rx="6" fill="#fff8e1"/>
+  <rect x="155" y="200" width="10" height="70" fill="url(#ribbon5)" rx="1"/>
+  <rect x="70" y="232" width="180" height="10" fill="url(#ribbon5)" rx="1"/>
+  <path d="M70 185 L90 200 L250 200 L270 185 L250 192 L90 192 Z" fill="url(#box5)" stroke="#ffca28" stroke-width="1"/>
+  <!-- =>3> :C18:>2 @07;5B0NBAO -->
+  <rect x="100" y="150" width="22" height="22" rx="4" fill="#ffcdd2" transform="rotate(-20 111 161)"/>
+  <rect x="200" y="145" width="20" height="20" rx="3" fill="#c5e1a5" transform="rotate(25 210 155)"/>
+  <rect x="260" y="175" width="24" height="24" rx="4" fill="#b3e5fc" transform="rotate(-10 272 187)"/>
+  <rect x="50" y="195" width="18" height="18" rx="3" fill="#e1bee7" transform="rotate(15 59 204)"/>
+  <rect x="130" y="115" width="20" height="20" rx="4" fill="#fff59d" transform="rotate(5 140 125)"/>
+  <rect x="230" y="120" width="18" height="18" rx="3" fill="#f8bbd9" transform="rotate(-15 239 129)"/>
+  <path d="M165 95 L167 101 L173 101 L168 105 L170 111 L165 106 L160 111 L162 105 L157 101 L163 101 Z" fill="#ffeb3b"/>
+  <path d="M255 100 L257 106 L263 106 L258 110 L260 116 L255 111 L250 116 L252 110 L247 106 L253 106 Z" fill="#ffcc80"/>
+</svg>

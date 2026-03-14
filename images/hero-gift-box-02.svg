@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fce4ec"/><stop offset="100%" stop-color="#f8bbd9"/></linearGradient>
+    <linearGradient id="box2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff8e1"/><stop offset="100%" stop-color="#ffecb3"/></linearGradient>
+    <linearGradient id="ribbon2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c8e6c9"/><stop offset="100%" stop-color="#a5d6a7"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg2)" rx="24"/>
+  <!-- 7><5B@8G5A:0O :>@>1:0 -->
+  <path d="M160 120 L220 150 L220 250 L160 280 L100 250 L100 150 Z" fill="url(#box2)" stroke="#ffcc80" stroke-width="1"/>
+  <path d="M160 120 L220 150 L160 180 L100 150 Z" fill="#fffde7"/>
+  <path d="M160 180 L220 150 L220 250 L160 280 Z" fill="#fff9c4"/>
+  <path d="M100 150 L160 180 L160 280 L100 250 Z" fill="#ffecb3"/>
+  <rect x="155" y="155" width="12" height="130" fill="url(#ribbon2)" transform="skewY(-20)" rx="2"/>
+  <ellipse cx="160" cy="155" rx="35" ry="18" fill="url(#ribbon2)"/>
+  <!-- 7@K2 M;5<5=B>2 -->
+  <circle cx="90" cy="100" r="12" fill="#ffcdd2"/>
+  <circle cx="250" cy="110" r="10" fill="#c5e1a5"/>
+  <circle cx="270" cy="200" r="8" fill="#b3e5fc"/>
+  <circle cx="50" cy="220" r="9" fill="#e1bee7"/>
+  <path d="M130 85 L132 90 L137 90 L133 94 L135 99 L130 96 L125 99 L127 94 L123 90 L128 90 Z" fill="#fff59d"/>
+  <path d="M220 85 L222 90 L227 90 L223 94 L225 99 L220 96 L215 99 L217 94 L213 90 L218 90 Z" fill="#ffcc80"/>
+</svg>

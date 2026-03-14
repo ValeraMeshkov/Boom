@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f3e5f5"/><stop offset="100%" stop-color="#e1bee7"/></linearGradient>
+    <linearGradient id="box4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fce4ec"/><stop offset="100%" stop-color="#f8bbd9"/></linearGradient>
+    <linearGradient id="ribbon4" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff9c4"/><stop offset="100%" stop-color="#ffeb3b"/></linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg4)" rx="24"/>
+  <!-- 204@0B=0O :>@>1:0, 284 A25@EC A1>:C -->
+  <path d="M100 260 L100 180 L160 150 L220 180 L220 260 L160 290 Z" fill="url(#box4)" stroke="#f48fb1" stroke-width="1"/>
+  <path d="M100 180 L160 150 L220 180 L160 210 Z" fill="#f8bbd9"/>
+  <path d="M160 150 L220 180 L220 260 L160 290 L160 210 Z" fill="#fce4ec"/>
+  <path d="M100 180 L100 260 L160 290 L160 210 Z" fill="#f8bbd9"/>
+  <line x1="160" y1="150" x2="160" y2="290" stroke="url(#ribbon4)" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="160" cy="180" r="12" fill="#ffeb3b"/>
+  <!-- >=D5BB8-?>;>A:8 -->
+  <line x1="70" y1="140" x2="95" y2="130" stroke="#81d4fa" stroke-width="5" stroke-linecap="round"/>
+  <line x1="250" y1="150" x2="275" y2="140" stroke="#c8e6c9" stroke-width="4" stroke-linecap="round"/>
+  <line x1="260" y1="230" x2="280" y2="250" stroke="#ffcc80" stroke-width="4" stroke-linecap="round"/>
+  <line x1="45" y1="240" x2="70" y2="255" stroke="#ce93d8" stroke-width="4" stroke-linecap="round"/>
+  <rect x="85" y="105" width="26" height="26" rx="5" fill="#b3e5fc" transform="rotate(-25 98 118)"/>
+  <rect x="215" y="100" width="22" height="22" rx="4" fill="#c8e6c9" transform="rotate(15 226 111)"/>
+</svg>
