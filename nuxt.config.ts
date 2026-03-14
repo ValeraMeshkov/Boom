@@ -47,8 +47,9 @@ export default defineNuxtConfig({
     },
   },
 
-  // SEO — глобальные мета (страницы переопределяют через useSeo)
+  // Base URL для GitHub Pages (например /Boom/) или '/' локально
   app: {
+    baseURL: process.env.NUXT_APP_BASE_URL || '/',
     head: {
       htmlAttrs: { lang: 'ru' },
       charset: 'utf-8',
